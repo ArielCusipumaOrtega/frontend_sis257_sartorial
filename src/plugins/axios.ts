@@ -7,7 +7,7 @@ const API_URL = import.meta.env.VITE_BASE_URL_ENDPOINT || 'http://127.0.0.1:3000
 
 const axiosInstance = axios.create({
   baseURL: API_URL,
-  timeout: 10000,
+  timeout: 60000, // 60s para tolerar arranques en frío en Render Free
 })
 
 axiosInstance.interceptors.request.use((config) => {

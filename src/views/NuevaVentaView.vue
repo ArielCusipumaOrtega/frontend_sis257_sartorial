@@ -207,21 +207,30 @@
               </div>
 
               <!-- Controles de Cantidad (Botones + Entrada manual) -->
-              <div class="d-flex align-items-center gap-1">
-                <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 text-white" @click="cambiarCantidad(item, -1)">-</button>
-                <input
-                  :value="item.cantidad"
-                  type="number"
-                  min="1"
-                  :max="item.stockMax"
-                  step="1"
-                  class="form-control form-control-sm text-center px-1 qty-input"
-                  style="width: 54px;"
-                  aria-label="Cantidad"
-                  @change="onCantidadManual(item, $event)"
-                  @blur="onCantidadManual(item, $event)"
-                />
-                <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 text-white" @click="cambiarCantidad(item, 1)">+</button>
+              <div class="d-flex flex-column align-items-center">
+                <div class="d-flex align-items-center gap-1">
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 text-white" @click="cambiarCantidad(item, -1)">-</button>
+                  <input
+                    :value="item.cantidad"
+                    type="number"
+                    min="1"
+                    :max="item.stockMax"
+                    step="1"
+                    class="form-control form-control-sm text-center px-1 qty-input"
+                    style="width: 54px;"
+                    aria-label="Cantidad"
+                    @change="onCantidadManual(item, $event)"
+                    @blur="onCantidadManual(item, $event)"
+                  />
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 text-white" @click="cambiarCantidad(item, 1)">+</button>
+                </div>
+                <small
+                  class="mt-1"
+                  :class="item.cantidad >= item.stockMax ? 'text-warning fw-semibold' : 'text-success'"
+                  style="font-size: 0.7rem;"
+                >
+                  Stock: {{ item.stockMax }}
+                </small>
               </div>
 
               <div class="text-end" style="min-width: 75px;">

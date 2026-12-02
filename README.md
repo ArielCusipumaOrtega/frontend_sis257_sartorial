@@ -14,6 +14,13 @@
 Aplicación cliente **Single Page Application (SPA)** de **Sartorial Prestige**, construida con **Vue 3 (Composition API)**, **TypeScript**, **Pinia**, **Vue Router 4** y **Bootstrap 5** bajo la identidad visual **Obsidian & Gold** para la gestión integral de una boutique de ropa formal y semiformal.
 
 > **Repositorio Backend complementario:** [backend_sis257_sartorial](https://github.com/ArielCusipumaOrtega/backend_sis257_sartorial)
+>
+> **Despliegue en Producción (Render):**
+> - **Aplicación Web (Frontend)**: [https://frontend-sis257-sartorial.onrender.com](https://frontend-sis257-sartorial.onrender.com)
+> - **API REST (Backend)**: [https://backend-sis257-sartorial.onrender.com/api/v1](https://backend-sis257-sartorial.onrender.com/api/v1)
+> - **Documentación Swagger**: [https://backend-sis257-sartorial.onrender.com/api/docs](https://backend-sis257-sartorial.onrender.com/api/docs)
+>
+> *(Nota: en el plan gratuito de Render el servidor backend entra en reposo tras 15 min de inactividad; la primera carga puede tardar ~30–50 s en despertar).*
 
 ---
 
